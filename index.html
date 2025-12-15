@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./src/output.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="./font-awesome-4.7.0/css/font-awesome.min.css"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <title>Document</title>
+  </head>
+  <body>
+    <section class="h-fit w-full">
+      <header>
+        <nav
+          class="w-full flex flex-row justify-between fixed top-0 px-7 bg-teenblue py-8 items-center z-50"
+        >
+          <a href="">
+            <img
+              src="./Assets/tcc-logo_wqj7qo.png"
+              alt=""
+              class="w-[200px] md:w-[350px]"
+              width="100%"
+            />
+          </a>
+
+          <ul
+            class="hidden lg:block lg:flex flex-row gap-8 list-none text-base font-normal leading-[24px] text-teenoffwhite"
+          >
+            <li>
+              <a href="">Home</a>
+            </li>
+            <li>
+              <a href="./about.html">About Us</a>
+            </li>
+            <li>
+              <select class="border-none bg-transparent w-[6rem]" name="" id="">
+                <option>Programs</option>
+                <option><a href="">Digital Inclusion</a></option>
+                <option>STEM 360</option>
+                <option><a href="">Go Girls</a></option>
+              </select>
+            </li>
+            <li>
+              <a href="">FAQs</a>
+            </li>
+            <li>
+              <a href="">Policy</a>
+            </li>
+          </ul>
+          <a
+            href=""
+            class="hidden lg:block text-[18px] font-medium leading-[28px] text-teenblue bg-teengreen px-[35px] py-[10px] rounded-[10px]"
+            >Join Us</a
+          >
+        </nav>
+      </header>
+      <main
+        class="w-full min-h-[150vh] mt-[5.8rem] md:mt-[6.4rem] lg:mt-[7rem]"
+      >
+        <section
+          class="w-full h-full bg-[url(../Assets/hero-blur_l9wv0r.png)] bg-no-repeat bg-cover grid grid-cols-1 md:grid-cols-2"
+        >
+          <div
+            class="col-span-1 h-fit md:h-full md:pl-[2rem] lg:pl-[9rem] pr-[3rem] pb-8 pt-4 flex flex-col items-center text-center md:text-left md:items-start justify-center bg-[url(../Assets/hero-info-blur_pbvkfk.png)] bg-no-repeat bg-cover"
+          >
+            <p class="text-[24px] font-semibold leading-8 text-teenblue">
+              Welcome to Teens Can Code
+            </p>
+            <h1 class="text-[60px] font-semibold leading-[60px] text-primary">
+              Empowering Young Nigerians Through Digital Inclusion
+            </h1>
+            <button
+              class="text-base w-[50%] font-semibold leading-6 text-teenblue bg-teengreen px-[50px] py-[10px] rounded-[10px] mt-10"
+            >
+              Join us now
+            </button>
+          </div>
+
+          <div class="col-span-1 h-full">
+            <img
+              class="w-full h-full object-contain"
+              src="./Assets/hero-img_xbszsi.png"
+              alt=""
+              width="100%"
+            />
+          </div>
+        </section>
+        <section
+          class="w-full min-h-screen bg-teenoffwhite py-[7rem] flex flex-col items-center gap-8"
+        >
+          <p
+            class="text-[33.9px] font-bold pb-8 leading-[33.6px] text-primary text-center"
+          >
+            The Digital Divide in Numbers
+          </p>
+          <div
+            class="max-w-full h-fit grid grid-cols-1 md:grid-cols-2 gap-8 mb-[10rem] px-8"
+          >
+            <div
+              class="col-span-1 bg-teenblue text-white rounded-3xl shadow-md shadow-gray-400 flex flex-col justify-center gap-4 py-8 px-[4rem]"
+            >
+              <img
+                src="./Assets/digital-1_mj9pzt.svg"
+                alt=""
+                width="100%"
+                class="size-[70px]"
+              />
+              <p class="text-[24px] font-medium leading-[36px]">
+                Over 60% of young Nigerians lack access to a computer or
+                reliable internet.
+              </p>
+            </div>
+            <div
+              class="col-span-1 bg-white shadow-md shadow-gray-400 rounded-3xl flex flex-col justify-center gap-4 py-8 px-[4rem]"
+            >
+              <img
+                src="./Assets/digital-2_ehxoee.svg"
+                alt=""
+                width="100%"
+                class="size-[70px]"
+              />
+              <p class="text-[24px] font-medium leading-[36px]">
+                Only 15% of students receive formal digital skills training in
+                school.
+              </p>
+            </div>
+            <div
+              class="col-span-1 bg-white shadow-md shadow-gray-400 rounded-3xl flex flex-col justify-center gap-4 py-8 px-[4rem]"
+            >
+              <img
+                src="./Assets/digital-3_xdezgs.svg"
+                alt=""
+                width="100%"
+                class="size-[70px]"
+              />
+              <p class="text-[24px] font-medium leading-[36px]">
+                Unemployment among Nigerian youth stands at over 30%, partly due
+                to lack of digital literacy.
+              </p>
+            </div>
+            <div
+              class="col-span-1 bg-teengreen shadow-md shadow-gray-400 rounded-3xl flex flex-col justify-center gap-4 py-8 px-[4rem]"
+            >
+              <img
+                src="./Assets/digital-4_ofndkv.svg"
+                alt=""
+                width="100%"
+                class="size-[70px]"
+              />
+              <p class="text-[24px] font-medium leading-[36px]">
+                Cyber risks are rising, yet many young people lack digital
+                safety education.
+              </p>
+            </div>
+          </div>
+          <div
+            class="w-full h-fit bg-teenoffwhite grid grid-cols-1 md:grid-cols-2 gap-8 px-8 py-8"
+          >
+            <div
+              class="col-span-1 flex flex-col items-center text-primary text-center md:text-start justify-center pr-4 gap-4"
+            >
+              <h1 class="font-bold text-[30px] lg:text-[48px] leading-[48px]">
+                Breaking Barriers, Building Futures
+              </h1>
+              <p class="text-[17.6px] font-normal leading-[26.4px]">
+                In today's digital world, access to technology and digital
+                skills is no longer a luxury—it's a necessity. Yet, millions of
+                young people in marginalized communities across Nigeria lack the
+                tools, training, and opportunities needed to succeed in the
+                digital economy. At Teens Can Code, we are on a mission to
+                change that.
+              </p>
+            </div>
+            <div class="col-span-1">
+              <figure
+                class="w-full h-[95%] border-2 border-white rounded-2xl overflow-hidden"
+              >
+                <img
+                  class="w-full h-full object-cover"
+                  src="./Assets/IMG_0558_1_o6gle6.jpg"
+                  alt=""
+                  width="100%"
+                />
+              </figure>
+            </div>
+          </div>
+        </section>
+        <section
+          class="bg-teenblue w-full h-fit grid grid-cols-1 space-y-8 md:grid-cols-2 py-[4rem] px-6"
+        >
+          <div
+            class="col-span-1 h-[23rem] text-white my-auto md:order-1 flex flex-col text-center md:text-start justify-center pl-10 pr-6 gap-4"
+          >
+            <h1 class="font-bold text-[30px] lg:text-[48px] leading-[48px]">
+              Our Mission
+            </h1>
+            <p class="text-[17.6px] font-normal leading-[26.4px]">
+              We are dedicated to advancing digital inclusion for young people
+              in underserved communities by providing them with the knowledge,
+              skills, and resources needed to thrive in a technology-driven
+              world.
+            </p>
+          </div>
+          <div class="col-span-1 h-[23rem] my-auto pl-2 pt-2">
+            <figure
+              class="w-full h-full border-2 border-white rounded-2xl overflow-hidden"
+            >
+              <img
+                class="w-full h-full object-cover"
+                src="./Assets/Copy_of_IMG_0817_bego8d.jpg"
+                alt=""
+                width="100%"
+              />
+            </figure>
+          </div>
+        </section>
+        <section
+          class="w-full min-h-screen flex flex-col bg-white gap-6 text-center md:text-start items-center py-[8rem] px-[4rem] lg:px-[12rem] text-primary"
+        >
+          <h1 class="text-[30px] lg:text-[48px] font-bold leading-[48px]">
+            The Problem We Are Solving
+          </h1>
+          <p class="text-[17.6px] font-normal leading-[26.4px]">
+            Many Nigerian youth face systemic barriers to digital participation,
+            including:
+          </p>
+          <div class="w-full h-fit grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div
+              class="grid-cols-1 bg-teenblue font-semibold text-[24px] md:text-[38px] leading-[41.6px] text-white px-9 py-10 rounded-3xl"
+            >
+              <p>Limited access to computers, internet, and digital tools</p>
+            </div>
+            <div
+              class="grid-cols-1 bg-darkwhite font-semibold text-[24px] md:text-[38px] leading-[41.6px] text-primary px-9 py-10 rounded-3xl"
+            >
+              <p class="mt-4">Lack of structured digital skills training</p>
+            </div>
+            <div
+              class="grid-cols-1 bg-lightgreen font-semibold text-[24px] md:text-[38px] leading-[41.6px] text-primary px-8 py-10 bg-slate-400 rounded-3xl"
+            >
+              <p class="mt-4">
+                Gaps in essential soft skills and financial literacy
+              </p>
+            </div>
+            <div
+              class="grid-cols-1 bg-teengreen font-semibold text-[24px] md:text-[38px] leading-[41.6px] text-primary px-8 bg-green-600 py-10 rounded-3xl"
+            >
+              <p>
+                Exposure to online risks with little or no digital safety
+                education
+              </p>
+            </div>
+          </div>
+
+          <p class="text-[18px] font-medium leading-[28px] px-12">
+            Without these critical resources, young people struggle to secure
+            quality jobs, pursue entrepreneurship, or navigate digital spaces
+            safely, further widening the digital divide.
+          </p>
+        </section>
+        <section
+          class="w-full h-fit bg-teenblue flex flex-col gap-[4rem] lg:px-[11rem] py-[4rem] justify-center items-center"
+        >
+          <div class="max-w-[600px] text-center">
+            <h1 class="text-[48px] font-bold leading-[62.4px] text-green-500">
+              How We Make a Difference
+            </h1>
+            <p class="text-[17.6px] font-medium leading-[26.4px] text-white">
+              Through our innovative programs, we equip young people with:
+            </p>
+          </div>
+          <div class="w-full grid grid-cols-2 lg:grid-cols-4 gap-8 px-4">
+            <figure class="col-span-1 flex flex-col items-center text-center">
+              <img
+                src="./Assets/solution-1_fo2neu.svg"
+                alt=""
+                width="100%"
+                class="w-[100px]"
+              />
+              <p
+                class="text-[17.6px] font-semibold leading-[26.4px] text-white"
+              >
+                Hands-on coding and technology training
+              </p>
+            </figure>
+            <figure class="col-span-1 flex flex-col items-center text-center">
+              <img
+                src="./Assets/solution-2_agtgld.svg"
+                alt=""
+                width="100%"
+                class="w-[100px]"
+              />
+              <p
+                class="text-[17.6px] font-semibold leading-[26.4px] text-white"
+              >
+                Soft skills and financial empowerment resources
+              </p>
+            </figure>
+            <figure class="col-span-1 flex flex-col items-center text-center">
+              <img
+                src="./Assets/solution-4_fiavh4.png"
+                alt=""
+                width="100%"
+                class="w-[100px]"
+              />
+              <p
+                class="text-[17.6px] font-semibold leading-[26.4px] text-white"
+              >
+                Digital literacy and online safety education
+              </p>
+            </figure>
+            <figure class="col-span-1 flex flex-col items-center text-center">
+              <img
+                src="./Assets/solution-3_rmdnit.png"
+                alt=""
+                width="100%"
+                class="w-[100px]"
+              />
+              <p
+                class="text-[17.6px] font-semibold leading-[26.4px] text-white"
+              >
+                Mentorship and career development opportunities
+              </p>
+            </figure>
+          </div>
+          <p
+            class="text-[32px] font-normal leading-[48px] text-white text-center"
+          >
+            By bridging the gap, we empower youth to shape their future and
+            contribute meaningfully to Nigeria’s digital economy.
+          </p>
+        </section>
+        <section
+          class="w-full min-h-screen text-teenblue space-y-8 py-[4rem] bg-white"
+        >
+          <div class="text-center space-y-4">
+            <h1 class="text-[48px] font-bold leading-[48px] mt-4">
+              Our Programs
+            </h1>
+            <p class="text-base leading-6 font-normal">
+              We offer tailored programs designed to equip young people with the
+              skills they need for the future:
+            </p>
+          </div>
+          <div
+            class="w-full h-fit grid grid-cols-1 md:grid-cols-2 gap-8 px-8 md:px-[4rem] lg:px-[14rem]"
+          >
+            <article
+              class="col-span-1 bg-teengreen rounded-2xl h-fit space-y-4 p-4"
+            >
+              <figure class="w-full h-[18rem] rounded-3xl overflow-hidden">
+                <img
+                  class="w-full h-full object-cover"
+                  src="./Assets/IMG_1578_xiyg56.jpg"
+                  alt=""
+                  width="100%"
+                />
+              </figure>
+              <p class="text-[17.6px] font-normal leading-[26.4px] text-white">
+                Coding Bootcamps – We organize Coding bootcamps and implement
+                large scale programs for global big techs, helping young people
+                learn programming languages and build real-world projects.
+              </p>
+            </article>
+            <article
+              class="col-span-1 space-y-4 h-fit bg-lightgreen rounded-2xl p-4"
+            >
+              <figure
+                class="w-full h-[18rem] bg-blue-900 rounded-3xl overflow-hidden"
+              >
+                <img
+                  class="w-full h-full object-cover"
+                  src="./Assets/DSC_7355_bpbfvl (1).jpg"
+                  alt=""
+                  width="100%"
+                />
+              </figure>
+              <p class="text-[17.6px] font-normal leading-[26.4px] text-black">
+                Digital Literacy Workshops – From digital literacy to
+                responsible digital use we organize workshops to help the public
+                understand internet safety, digital communication, and
+                responsible tech use.
+              </p>
+            </article>
+            <article
+              class="col-span-1 h-fit space-y-4 bg-blue-300 rounded-2xl p-4"
+            >
+              <figure class="w-full h-[19rem] rounded-3xl overflow-hidden">
+                <img
+                  class="w-full h-full object-cover"
+                  src="./Assets/Virtual_reality_headset_and_digital_interface_1_qjgsmz.png"
+                  alt=""
+                  width="100%"
+                />
+              </figure>
+              <p class="text-[17.6px] font-normal leading-[26.4px] text-black">
+                GoGirls Initiative – Our STEM for Girls Initiative “Go Girls” is
+                bridging the gender gap in tech by empowering young girls.
+              </p>
+            </article>
+            <article
+              class="col-span-1 h-fit space-y-4 bg-teenblue rounded-2xl p-4"
+            >
+              <figure class="w-full h-[19rem] rounded-3xl overflow-hidden">
+                <img
+                  class="w-full h-full object-cover"
+                  src="./Assets/patnership_11zon_d3kzzl.jpg"
+                  alt=""
+                  width="100%"
+                />
+              </figure>
+              <p class="text-[17.6px] font-normal leading-[26.4px] text-white">
+                Tech Career Mentorship – We help young people connect with
+                industry professionals and gain career guidance.
+              </p>
+            </article>
+          </div>
+        </section>
+        <section
+          class="w-full flex flex-col gap-4 items-center justify-center text-center py-[3rem] px-[3.5rem]"
+        >
+          <h1
+            class="font-bold text-[30px] md:text-[48px] leading-[48px] text-teenblue max-w-[1000px]"
+          >
+            Let's work together to create a world where no young person is left
+            behind in the digital revolution.
+          </h1>
+          <p class="text-base leading-6 font-normal max-w-[800px]">
+            We believe in a future where every young person, regardless of
+            location, gender, or background, has equitable access to digital
+            education and opportunities. Whether you're a student, parent,
+            educator, or potential partner, there are many ways to get involved.
+          </p>
+          <p class="text-sm leading-5 font-semibold">
+            Sign up for our programs, Become a mentor or volunteer, Partner with
+            us to expand digital inclusion
+          </p>
+          <div class="max-w-[200px] h-[50px] flex flex-row relative">
+            <figure
+              class="size-[50px] border rounded-full overflow-hidden p-1 bg-teengreen"
+            >
+              <img
+                src="./Assets/solution-4_yaqpzl.png"
+                alt=""
+                width="100%"
+                class="w-full h-full object-cover rounded-full"
+              />
+            </figure>
+            <figure
+              class="size-[50px] border rounded-full overflow-hidden p-1 bg-teengreen ml-[-20px]"
+            >
+              <img
+                src="./Assets/solutions-3_rsqetz.png"
+                alt=""
+                width="100%"
+                class="w-full h-full object-cover rounded-full"
+              />
+            </figure>
+            <figure
+              class="size-[50px] border rounded-full overflow-hidden p-1 bg-teengreen ml-[-20px]"
+            >
+              <img
+                src="./Assets/soution-2_yqut1e.png"
+                alt=""
+                width="100%"
+                class="w-full h-full object-cover rounded-full"
+              />
+            </figure>
+            <figure
+              class="size-[50px] border rounded-full overflow-hidden p-1 bg-teengreen ml-[-20px]"
+            >
+              <img
+                src="./Assets/solution-4_yaqpzl.png"
+                alt=""
+                width="100%"
+                class="w-full h-full object-cover rounded-full"
+              />
+            </figure>
+          </div>
+          <button
+            class="w-fit rounded-[10px] bg-green-500 py-[12px] px-[4rem] text-[18px] font-medium leading-[28px] text-blue-950"
+          >
+            Join Us
+          </button>
+        </section>
+      </main>
+      <footer
+        data-aos="flip-up"
+        data-aos-duration="30rewqs"
+        class="w-full h-fit pt-[4rem] pb-[3rem] px-[2rem] bg-teenblue"
+      >
+        <div
+          class="grid grid-cols-2 lg:grid-cols-6 gap-8 justify-between pb-[4rem] h-[70%]"
+        >
+          <figure
+            class="col-span-2 lg:col-span-1 h-[100px] flex justify-center lg:justify-start items-center"
+          >
+            <img
+              src="./Assets/tcc-logo_wqj7qo.png"
+              alt=""
+              width="100%"
+              class="w-[200px]"
+            />
+          </figure>
+          <figure
+            class="col-span-2 lg:col-span-1 h-fit flex flex-col justify-center text-center lg:text-start lg:justify-start space-y-2"
+          >
+            <h2 class="text-[22px] font-semibold leading-[28px] text-white">
+              Organization
+            </h2>
+            <ul
+              class="text-[16px] font-normal flex flex-row justify-center gap-[20px] items-center lg:flex-col lg:items-start lg:gap-y-3 lg:justify-start leading-5 text-white"
+            >
+              <li>
+                <a href="./about.html">About</a>
+              </li>
+              <li>
+                <a href="">Programs</a>
+              </li>
+              <li>
+                <a href="">FAQs</a>
+              </li>
+              <li>
+                <a href="">Policy</a>
+              </li>
+            </ul>
+          </figure>
+          <figure class="col-span-1 space-y-2">
+            <h2 class="text-[22px] font-semibold leading-[28px] text-white">
+              Policy
+            </h2>
+            <ul class="text-[16px] font-normal leading-5 text-white space-y-3">
+              <li>
+                <a href="">Organizational Policy</a>
+              </li>
+              <li>
+                <a href="">Data Policy</a>
+              </li>
+              <li>
+                <a href="">Child Protection and Safeguarding Policy</a>
+              </li>
+              <li>
+                <a href="">Code of Conduct for Staff and Volunteers</a>
+              </li>
+              <li>
+                <a href="">Website Privacy Policy</a>
+              </li>
+            </ul>
+          </figure>
+          <figure class="col-span-1 space-y-2">
+            <h2 class="text-[22px] font-semibold leading-[28px] text-white">
+              Contact Us
+            </h2>
+            <ul class="text-[16px] font-normal leading-5 text-white space-y-3">
+              <li>
+                <a href=""
+                  ><span class="block">Email:</span>info@teenscancode.com.ng</a
+                >
+              </li>
+              <li>
+                <a href=""
+                  ><span class="block">Location:</span> 147/149, Akowonjo road,
+                  Egbeda, Lagos, Nigeria</a
+                >
+              </li>
+              <li>
+                <a href=""
+                  ><span class="block">Phone Number:</span> +234 704 450 0234</a
+                >
+              </li>
+            </ul>
+          </figure>
+          <figure class="col-span-2">
+            <p class="text-[18px] font-normal leading-6 text-white">
+              Subscribe for Latest News and Resources
+            </p>
+            <div class="grid grid-cols-3 gap-4 border rounded-md p-4">
+              <input
+                type="email"
+                placeholder="Enter your email address"
+                class="col-span-2 py-3"
+              />
+              <button class="col-span-1 py-3 bg-green-500 rounded-lg">
+                Send
+              </button>
+            </div>
+          </figure>
+        </div>
+        <p
+          class="text-center border-t pt-8 text-[18px] font-normal leading-6 text-white"
+        >
+          © 2025 Copyrights by Teenscancode
+        </p>
+      </footer>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
